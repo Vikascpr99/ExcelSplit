@@ -131,7 +131,7 @@ def process_excel_server(file_path):
         # Build output DataFrame
         out_df = pd.DataFrame()
         out_df["To"] = df["Dest Zip"].apply(format_zip)
-        out_df["Transit Days"] = df["TNTDAYS"]
+        out_df["Transit Days"] = pd.to_numeric(df["TNTDAYS"], errors="coerce").astype("Int64")
 
         out_df.drop_duplicates(inplace=True)
         

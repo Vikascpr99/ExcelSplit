@@ -1,0 +1,42 @@
+Step-by-Step: Convert Python Script to .exe
+✅ 1. Install PyInstaller
+Open Command Prompt and run:
+
+bash
+pip install pyinstaller
+✅ 2. Navigate to Your Script Folder
+bash
+cd D:\TNTSplit
+Make sure tntsplit.py is in this folder.
+
+✅ 3. Create the .exe
+Run this command:
+
+bash
+pyinstaller --onefile --noconsole tntsplit.py
+--onefile: bundles everything into a single .exe
+
+--noconsole: hides the terminal window (useful if you don’t need console output)
+
+If you want to see logs or errors, remove --noconsole.
+
+✅ 4. Find Your .exe
+After it finishes, go to:
+
+Code
+D:\TNTSplit\dist\tntsplit.exe
+
+
+
+
+
+
+
+================
+
+pyinstaller --onefile --hidden-import openpyxl --hidden-import pandas tnt_processor.py
+
+
+pyinstaller --onefile tnysplt.py  --hidden-import pandas._libs.hashtable --hidden-import pandas._libs.missing --hidden-import pandas._libs.tslibs.conversion --hidden-import numpy.random._generator --hidden-import numpy.random._pickle --hidden-import openpyxl
+
+
